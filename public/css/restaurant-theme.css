@@ -1,0 +1,70 @@
+/* restaurant-theme.css */
+
+/* Sidebar background warm brown */
+.main-sidebar {
+  background-color: #7B3F00 !important;
+}
+
+/* Brand logo and footer background and text */
+.brand-link, .main-footer {
+  background-color: #FFD966 !important;
+  color: #5A2E00 !important;
+}
+
+/* Active sidebar menu highlight */
+.nav-sidebar .nav-link.active {
+  background-color: #FFA726 !important;
+  color: #3E2723 !important;
+}
+
+/* Sidebar user panel background */
+.user-panel {
+  background-color: #FFF3E0 !important;
+}
+
+/* Brand logo style */
+.brand-link img {
+  border-radius: 50%;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+/* Make cards, content, and white boxes transparent */
+.card, .content, .box, .table, .bg-white {
+  background-color: rgba(255, 255, 255, 0.6) !important;
+  /* 0.6 = 60% opacity. Decrease number for more transparency. */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07); /* subtle shadow remains */
+  border-radius: 10px;
+  border: none;
+}
+.card, .content, .box, .bg-white, .table, .form-control {
+  background-color: rgba(255, 255, 255, 0.2) !important; /* 0.2 = 20% opacity */
+  border-radius: 10px;
+  border: none;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+.table th, .table td {
+  background-color: rgba(255,255,255,0.18) !important;
+}
+
+.card, .content, .box, .bg-white, .table, .form-control {
+  color: #381c00;
+  text-shadow: 0 1px 3px rgba(255,255,255,0.15);
+}
+/* Sidebar selected item highlight */
+.nav-link.active {
+  background-color: #FFD966 !important; /* Yellow highlight */
+  color: #381c00 !important; /* Dark text for contrast */
+  border-radius: 8px;
+}
+
+/* Main content background: food image with translucent warm gradient overlay */
+.content-wrapper {
+  background: 
+    linear-gradient(rgba(255, 183, 77, 0.3), rgba(255, 224, 178, 0.3)),
+    url("/img/bg.png") center center/cover no-repeat fixed;
+  min-height: 100vh;
+}
+.navbar, .navbar-default, .navbar-light, .navbar-static-top, .main-header, header {
+  background-color: rgba(255,255,255,0.16) !important;
+  box-shadow: none;
+  border: none;
+}

@@ -1,0 +1,37 @@
+/* restaurant-theme.css */
+
+/* Sidebar background warm brown */
+.main-sidebar {
+  background-color: #7B3F00 !important;
+}
+
+/* Brand logo and footer background and text */
+.brand-link, .main-footer {
+  background-color: #FFD966 !important;
+  color: #5A2E00 !important;
+}
+
+/* Active sidebar menu highlight */
+.nav-sidebar .nav-link.active {
+  background-color: #FFA726 !important;
+  color: #3E2723 !important;
+}
+
+/* Sidebar user panel background */
+.user-panel {
+  background-color: #FFF3E0 !important;
+}
+
+/* Brand logo style */
+.brand-link img {
+  border-radius: 50%;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Main content background: food image with translucent warm gradient overlay */
+.content-wrapper {
+  background: 
+    linear-gradient(rgba(255, 183, 77, 0.3), rgba(255, 224, 178, 0.3)),
+    url("/images/restaurant-food-bg.jpg") center center/cover no-repeat fixed;
+  min-height: 100vh;
+}
